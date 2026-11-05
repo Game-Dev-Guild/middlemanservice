@@ -1,10 +1,39 @@
 # SafeSwap — Middleman & Escrow Platform (PWA)
 
-A trusted middleman and escrow Progressive Web App developed for the **CS111 Startup Simulation Project** (CS111 Introduction to Computing • Section 1D • Team 4).
+A trusted middleman and escrow Progressive Web App developed for the **CS111 Startup Simulation Final Examination Project** (CS111 Introduction to Computing • Section 1D • Startup Team 2).
 
 SafeSwap provides an auditable, fraud-resistant escrow service for peer-to-peer student transactions, digital services, electronics, and student freelancing/micro-gigs in the Philippines. It operates a secure workflow where buyer funds are collected via **Manual QR Ph**, verified by human staff, safely protected during seller delivery and inspection, and disbursed to the seller via **QR Ph / InstaPay**.
 
 ---
+
+## 🏢 Startup Company Structure & Organizational Roster (20 Members)
+
+**Course & Milestone:** **CS111 Introduction to Computing** (Final Project-Based Examination)  
+**Academic Section:** Section 1D • **Startup Team:** Team 2 (20 Members)  
+**Simulated Company:** **SafeSwap Technologies Inc.**  
+
+### 👔 Executive Leadership Team (C-Suite)
+
+| Executive Position | Member | Core Responsibilities (per Official CS111 Simulation Guide) | GitHub |
+| :--- | :--- | :--- | :---: |
+| **Chief Executive Officer (CEO)** | **Danlord Farell A. Soriano** | Coordinates the entire startup, executive team, and department leads; confirms project scope and deliverables; tracks milestones; evaluates team contributions; represents startup on Demo Day | [@Daffy-Ducky](https://github.com/Daffy-Ducky) |
+| **Chief Technology Officer (CTO)** | **Justine Roy P. Salvador** | Coordinates technical direction, system architecture, engineering, and data groups; ensures implementation aligns with README | [@JRSstuff](https://github.com/JRSstuff) |
+| **Chief Operating Officer (COO)** | **Leian** | Coordinates day-to-day operations, schedules, meeting minutes archive, and milestone task tracking | — |
+| **Chief Financial Officer (CFO)** | **Genelyn** | Prepares hypothetical ₱500,000 startup capital allocation, development/operational expenses, and sustainability model | — |
+| **Chief Marketing Officer (CMO)** | **Mylde** | Defines customer personas, product value proposition, market communication, and demand evidence | — |
+| **Chief Product Officer (CPO)** | **Fred** | Leads product requirements, essential feature prioritization, scope boundaries, and user feedback integration | — |
+
+---
+
+### 🏛️ Functional Departments & Member Assignments
+
+| Department | Department Scope | Assigned Members | Core Deliverables |
+| :--- | :--- | :--- | :--- |
+| **Software Engineering** | Core Engine & Prototype Development | **Justine** (Lead/CTO), **Vernald**, **Kyl**, **Shawn**, **John Kurt** | Next.js/Vite PWA escrow core, QR Ph / InstaPay transaction flow, API routes, database state integration |
+| **Algorithms & Data** | Financial Logic & Verification Rules | **Lanz**, **Mark**, **Makkin** | Escrow state machine, integer centavo math, anti-fraud duplicate reference detection, Four-Eyes rule |
+| **UI & UX Design** | Ergonomics & Accessible Design Tokens | **Ferdinand**, **David** | User journey maps, mobile-first design tokens, high-contrast WCAG 2.1 AA component gallery |
+| **Quality Assurance & Testing** | Verification, Test Cases & Defects | **Lucky**, **Aldron**, **Josephine** | 58+ Vitest unit & integration test suites, manual edge-case testing, defect logs, limitations report |
+| **Research & Documentation** | Academic Paper & Medium Series | **Earl**, **Jan** | CS111 Final Research Paper, 3 published Medium development articles, meeting minutes archive |
 
 ## 📱 Product Tour & Interface Showcase
 
